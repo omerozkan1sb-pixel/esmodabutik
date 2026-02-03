@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ES Moda Butik - Kadın Giyim & Aksesuar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Poppins', sans-serif; background:#fdf8fb; color:#333; line-height:1.7; }
+    header { background: linear-gradient(135deg, #7b1fa2, #c2185b); color:white; padding:1.2rem 6%; position:fixed; width:100%; top:0; z-index:100; box-shadow:0 4px 15px rgba(0,0,0,0.15); }
+    nav { display:flex; justify-content:space-between; align-items:center; max-width:1300px; margin:auto; }
+    .logo { font-size:2rem; font-weight:700; letter-spacing:1px; }
+    ul { list-style:none; display:flex; gap:2.5rem; }
+    a { color:white; text-decoration:none; font-weight:500; transition:0.3s; }
+    a:hover { color:#ffccdd; }
+    .hero { height:100vh; background: linear-gradient(rgba(123,31,162,0.55), rgba(194,24,91,0.55)), url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80') center/cover no-repeat; display:flex; align-items:center; justify-content:center; text-align:center; color:white; padding:0 6%; }
+    .hero h1 { font-size:5rem; margin-bottom:1.2rem; text-shadow:3px 3px 12px rgba(0,0,0,0.6); }
+    .hero p { font-size:1.6rem; margin-bottom:2.5rem; max-width:700px; }
+    .cta { background:#ff69b4; color:white; border:none; padding:1.2rem 3.5rem; font-size:1.4rem; border-radius:50px; cursor:pointer; transition:all 0.4s; box-shadow:0 8px 25px rgba(255,105,180,0.5); text-decoration:none; display:inline-block; }
+    .cta:hover { transform:translateY(-8px); background:#ff1493; box-shadow:0 15px 35px rgba(255,20,147,0.6); }
+    section { padding:10rem 6%; max-width:1300px; margin:auto; }
+    h2 { text-align:center; font-size:3.5rem; margin-bottom:3.5rem; color:#7b1fa2; }
+    .categories { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:2.5rem; }
+    .card { background:white; border-radius:20px; overflow:hidden; box-shadow:0 12px 30px rgba(0,0,0,0.1); transition:0.5s; text-align:center; }
+    .card:hover { transform:translateY(-15px); box-shadow:0 20px 40px rgba(123,31,162,0.2); }
+    .card img { width:100%; height:400px; object-fit:contain; background:#f9f9f9; padding:20px; border-bottom:1px solid #eee; }
+    .card h3 { padding:1rem; font-size:1.5rem; color:#c2185b; }
+    .card p { padding:0 1.5rem 1rem; font-size:1.1rem; color:#555; }
+    .card .price { font-size:1.4rem; font-weight:600; color:#7b1fa2; margin:1rem 0; }
+    .card .btn { background:#c2185b; color:white; padding:0.8rem 1.5rem; border-radius:30px; text-decoration:none; display:inline-block; margin:1rem 0; font-weight:500; transition:0.3s; }
+    .card .btn:hover { background:#7b1fa2; transform:translateY(-3px); }
+    .about { background:#f9e8f0; border-radius:20px; padding:4rem; text-align:center; }
+    .about p { font-size:1.2rem; max-width:900px; margin:0 auto 1.5rem; color:#444; }
+    .contact { text-align:center; font-size:1.3rem; }
+    .contact a { color:#c2185b; text-decoration:underline; }
+    footer { background:#7b1fa2; color:white; text-align:center; padding:4rem 6%; font-size:1.1rem; }
+    @media (max-width:768px) { .hero h1 { font-size:3.5rem; } nav ul { gap:1.2rem; font-size:0.95rem; flex-wrap:wrap; justify-content:center; } section { padding:6rem 5%; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">ES Moda Butik</div>
+      <ul>
+        <li><a href="#home">Ana Sayfa</a></li>
+        <li><a href="#koleksiyon">Koleksiyon</a></li>
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div>
+      <h1>ES Moda Butik</h1>
+      <p>Kadın giyim • İç giyim • Takı & Aksesuar – Şıklık senin tarzınla başlar</p>
+      <a href="https://www.shopier.com/esgiyimaksesuar" class="cta" target="_blank">Online Mağazaya Git →</a>
+    </div>
+  </section>
+
+  <section id="koleksiyon">
+    <h2>Koleksiyonumuz</h2>
+    <div class="categories">
+      <div class="card">
+        <img src="https://thumbs.dreamstime.com/b/men-grey-blank-hoodie-template-two-sides-natural-shape-invisible-mannequin-your-design-mockup-print-isolated-white-155842964.jpg" alt="Melbourne Hoodie">
+        <h3>Melbourne Oversize Hoodie (Gri)</h3>
+        <p>Crop kesim, rahat pamuklu hoodie. Günlük streetwear için ideal.</p>
+        <div class="price">850 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+      <div class="card">
+        <img src="https://static.oysho.net/assets/public/e165/752d/0de94eac893d/d4117447139a/M3398224545-f1/M3398224545-f1.jpg?ts=1758548953162" alt="Oysho Eşofman Altı">
+        <h3>Oysho Tarzı Eşofman Altı (Çok Renkli)</h3>
+        <p>Yumuşak kumaş, bol paça, lastik bel. Rahat ve şık günlük kullanım.</p>
+        <div class="price">650 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+      <div class="card">
+        <img src="https://www.sefamerve.com/image/cache/data/202305/17/1684315770889_2-1200x627.jpg?t=new" alt="Plise Etek Seti">
+        <h3>Plise Detaylı Etek & Ceket Takım (Kahve)</h3>
+        <p>Tesettür uyumlu, şık kesim takım. Ofis ve günlük için mükemmel.</p>
+        <div class="price">1200 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+      <div class="card">
+        <img src="https://i.ebayimg.com/images/g/mZEAAOSwp6pk9e9L/s-l1200.jpg" alt="Mini Etek Modelleri">
+        <h3>Spor Şık Mini Etek (Çeşitli Renkler)</h3>
+        <p>Plise veya wrap detaylı, tenis etek tarzı. Genç ve dinamik kombinler için.</p>
+        <div class="price">750 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+      <div class="card">
+        <img src="https://www.jewelryunlimited.com/media/catalog/product/i/m/img_0080-b_1_6.jpg" alt="Harf Kolyeler">
+        <h3>İsimli Altın Kaplama Harf Kolye</h3>
+        <p>Kişiselleştirilebilir harf kolyeler. Hediyelik ve günlük şıklık için.</p>
+        <div class="price">550 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+      <div class="card">
+        <img src="https://i.etsystatic.com/8707968/r/il/856631/6113234773/il_fullxfull.6113234773_z4mu.jpg" alt="Çizgili Gömlek">
+        <h3>Oversize Çizgili Gömlek (Bordo-Bej)</h3>
+        <p>Rahat kesim, düğmeli gömlek. Jean veya etekle mükemmel kombin.</p>
+        <div class="price">950 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/2f5cc151-09d5-46b0-860b-1c9e67f46118.__CR0,0,1940,1200_PT0_SX970_V1___.jpg" alt="Triko Set">
+        <h3>Zikzak Desenli Triko Kazak + Pantolon Seti</h3>
+        <p>Yumuşak triko kumaş, kışlık şık set. Sıcak ve zarif.</p>
+        <div class="price">1300 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+      <div class="card">
+        <img src="https://static.oysho.net/assets/public/a7aa/2d79/bd4d4be29c9d/b2fa058d859f/31246227800-f1/31246227800-f1.jpg?ts=1758548953162" alt="Şort Modelleri">
+        <h3>Oysho Tarzı Şort (Çok Renkli)</h3>
+        <p>Hafif, elastik bel şortlar. Yaz ve spor için ideal.</p>
+        <div class="price">600 TL</div>
+        <a href="https://www.shopier.com/esgiyimaksesuar" class="btn" target="_blank">Detaylı Gör</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="hakkimizda" class="about">
+    <h2>ES Moda Butik Hakkında</h2>
+    <p>Selamlar!</p>
+    <p>ES Moda Butik olarak 2024 yılından beri kadınların tarzını tamamlayan, kaliteli ve uygun fiyatlı parçaları sizlerle buluşturuyoruz. İstanbul’da yer alan küçük ama sıcacık dükkanımızda başlayan hikayemiz, siz kadınların gözdesi olmayı bekliyor! İki arkadaş ve en önemlisi iki girişimci kadın olarak çıktığımız bu yolda şimdi online mağazamızla tüm desteklerinizi bekliyoruz.</p>
+    <p>Burada sadece elbise, iç giyim, takı ve aksesuar satmıyoruz; her kadının kendini özel hissetmesini sağlayacak o “tamam işte bu benim!” anını yaratmaya çalışıyoruz. Sezonun en trend modellerinden zamansız klasiklere, günlük rahatlıktan özel gün şıklığına kadar her tarza hitap eden bir koleksiyonumuz var.</p>
+    <p>Dükkanımızda birebir deneyip beğendiğimiz parçaları seçiyoruz, beden ölçüleri ve kumaş kalitesini en ince ayrıntısına kadar kontrol ediyoruz. Online alışverişte de aynı özeni gösteriyoruz: hızlı kargo, kolay iade ve samimi müşteri desteğiyle yanınızdayız.</p>
+    <p>Bizi Instagram’dan takip et, WhatsApp’tan yaz, dükkana uğra – fark etmez! Her zaman güleryüzle ve en güzel enerjimizle buradayız.</p>
+    <p>Senin tarzın, bizim ilhamımız. 💕</p>
+    <p><strong>ES Moda Butik Ailesi</strong><br>
+    İstanbul / Yunus Emre, Veysel Karani Cd. 140/A, 34791 Sancaktepe/İstanbul<br>
+    WhatsApp: <a href="https://wa.me/905372685859" target="_blank">0537 268 58 59</a><br>
+    Instagram: <a href="https://www.instagram.com/es_modabutik/" target="_blank">@es_modabutik</a><br>
+    E-posta: esmodabutik@hotmail.com</p>
+  </section>
+
+  <section id="iletisim" class="contact">
+    <h2>Bize Ulaşın</h2>
+    <p>İstanbul / Yunus Emre, Veysel Karani Cd. 140/A, 34791 Sancaktepe/İstanbul</p>
+    <p>WhatsApp & Telefon: <a href="https://wa.me/905372685859" target="_blank">0537 268 58 59</a></p>
+    <p>E-posta: <a href="mailto:esmodabutik@hotmail.com">esmodabutik@hotmail.com</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/es_modabutik/" target="_blank">@es_modabutik</a></p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Yunus+Emre,+Veysel+Karani+Cd.+140/A,+34791+Sancaktepe/İstanbul" target="_blank" style="color:#c2185b;">Haritada Göster</a></p>
+    <p>Online alışveriş için mağazamıza göz at!</p>
+  </section>
+
+  <footer>
+    <p>© 2026 ES Moda Butik - Tüm hakları saklıdır. Online Mağaza: Shopier</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
